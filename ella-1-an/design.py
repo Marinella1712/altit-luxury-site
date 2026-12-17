@@ -105,10 +105,10 @@ if __name__ == '__main__':
     elif kind == 'outro':
         final = len(sys.argv) > 4 and sys.argv[4] == 'final'
         if final:   # après la vidéo des 1 an
-            lines = [('HAPPY BIRTHDAY', F_SANS, 22, (255, 255, 255), 520, 0.2, 8),
+            lines = [('HAPPY 1ST BIRTHDAY', F_SANS, 20, (255, 255, 255), 520, 0.2, 7),
                      ('Ella', F_SCRIPT, 210, PINK, 700, 0.5, 0),
                      ('—', F_SANS, 10, PINK, 770, 1.1, 0),
-                     ('1 Year', F_SCRIPT, 64, (255, 255, 255), 850, 1.3, 0)]
+                     ('17 · 12 · 2026', F_SERIF, 34, (255, 255, 255), 830, 1.3, 0)]
         else:       # en attendant demain
             lines = [('TO BE CONTINUED', F_SANS, 20, (255, 255, 255), 560, 0.2, 7),
                      ('1 Year', F_SCRIPT, 150, PINK, 720, 0.5, 0),

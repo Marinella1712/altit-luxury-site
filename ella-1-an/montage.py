@@ -3,7 +3,7 @@
 transitions douces, écran de fin et berceuse (music.py).
 
 Demain : copier la vidéo des 1 an dans clips/12-an.mp4 (ou .mov), puis
-    python3 montage.py --titre12 "1 Year"
+    ./prep_hdr_bw.sh IMG.mov clips/12-an.mp4 && python3 make_title.py "1 an" title-12.png --ombre && python3 montage.py
 Dès que 12 vidéos sont présentes, l'écran de fin devient « Happy Birthday Ella ».
 """
 import argparse, glob, os, subprocess, json
